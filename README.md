@@ -2,7 +2,7 @@
 
 **Data engineer, open to roles anywhere in the US.** I worked five years in industrial automation, first as a software developer and then as a technology consultant: REST APIs between the shop floor and enterprise systems, ERP integrations, and image inspection in Python. In December 2026 I completed an MS in Information Technology and Management and an MBA at UT Dallas. I am preparing for the AWS Certified Data Engineer – Associate exam.
 
-[LinkedIn](https://www.linkedin.com/in/siddharthbhamare)
+[LinkedIn](https://www.linkedin.com/in/siddharthbhamare) · [siddharthbhamarev@gmail.com](mailto:siddharthbhamarev@gmail.com)
 
 <table>
   <tr>
